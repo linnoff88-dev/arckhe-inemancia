@@ -1,62 +1,51 @@
-ï»¿# ARCKHÉ.NCIA ê¢â¬â o caderno do canal, virado curso
+[![arckhe-inemancia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inemancia/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# ARCKHÉ AI.NCIA — o caderno do canal, virado curso
 
+Curso de **leitura editorial** montado a partir do canal de Telegram **ARCKHÉ AI.NCIA**:
+27 tópicos reorganizados em 6 trilhas sobre a parte que a máquina não faz por você —
+atenção, percepção, hábito, persuasão e as habilidades humanas que seguem escassas.
 
-Curso de **leitura editorial** montado a partir do canal de Telegram **ARCKHÉ.NCIA**:
-27 têÂ³picos reorganizados em 6 trilhas sobre a parte que a mêÂ¡quina nêÂ£o faz por vocêÂª ê¢â¬â
-atenêÂ§êÂ£o, percepêÂ§êÂ£o, hêÂ¡bito, persuasêÂ£o e as habilidades humanas que seguem escassas.
-
-ê¢Å¾Â¡ê¯Â¸Â **Abrir o curso:** [`curso/index.html`](./curso/index.html) (a raiz redireciona para lêÂ¡).
+➡️ **Abrir o curso:** [`curso/index.html`](./curso/index.html) (a raiz redireciona para lá).
 
 ## Trilhas
 
-| # | Trilha | SeêÂ§êÂµes |
+| # | Trilha | Seções |
 |---|--------|:------:|
-| 1 | NeurociêÂªncia da AtenêÂ§êÂ£o & do Foco | 6 |
-| 2 | PercepêÂ§êÂ£o & Autoconhecimento | 5 |
-| 3 | HêÂ¡bitos, MotivaêÂ§êÂ£o & DeterminaêÂ§êÂ£o | 5 |
+| 1 | Neurociência da Atenção & do Foco | 6 |
+| 2 | Percepção & Autoconhecimento | 5 |
+| 3 | Hábitos, Motivação & Determinação | 5 |
 | 4 | Habilidades & Talentos do Futuro | 3 |
-| 5 | PersuasêÂ£o & Psicologia Viral | 5 |
+| 5 | Persuasão & Psicologia Viral | 5 |
 | 6 | Recursos do Canal | 3 |
 
-**27 seêÂ§êÂµes no total.** Cada têÂ³pico do canal virou uma seêÂ§êÂ£o de leitura.
+**27 seções no total.** Cada tópico do canal virou uma seção de leitura.
 
 ## Formato
 
-Feito no padrêÂ£o **formato-curso ARCKHÉ v3** (reading-mode editorial): papel quente, tipografia
-serif (Spectral + Source Serif 4), um êÂºnico acento, coluna de leitura com trilho de margem
-(sidenotes), progresso silencioso, temas papel/sêÂ©pia/escuro e modo de legibilidade. Tudo
-**self-contained** ê¢â¬â HTML estêÂ¡tico, sem build, sem backend; abre em `file://` ou em qualquer
-host estêÂ¡tico (GitHub Pages / Vercel).
+Feito no padrão **formato-curso ARCKHÉ AI v3** (reading-mode editorial): papel quente, tipografia
+serif (Spectral + Source Serif 4), um único acento, coluna de leitura com trilho de margem
+(sidenotes), progresso silencioso, temas papel/sépia/escuro e modo de legibilidade. Tudo
+**self-contained** — HTML estático, sem build, sem backend; abre em `file://` ou em qualquer
+host estático (GitHub Pages / Vercel).
 
 ```
 curso/
-ê¢âÅê¢ââ¬ê¢ââ¬ index.html              landing (lista as trilhas)
-ê¢âÅê¢ââ¬ê¢ââ¬ t1.html ê¢â¬Â¦ t6.html       êÂ­ndices de trilha (cards dos mêÂ³dulos)
-ê¢âÅê¢ââ¬ê¢ââ¬ t1-1.html ê¢â¬Â¦ t6-1.html   10 mêÂ³dulos (pêÂ¡ginas de leitura)
-ê¢ââê¢ââ¬ê¢ââ¬ assets/                 learn.css êÂ· learn.js (camada v3)
+├── index.html              landing (lista as trilhas)
+├── t1.html … t6.html       índices de trilha (cards dos módulos)
+├── t1-1.html … t6-1.html   10 módulos (páginas de leitura)
+└── assets/                 learn.css · learn.js (camada v3)
 ```
 
-Estrutura de 3 nêÂ­veis (Curso ê¢â â Trilha ê¢â â MêÂ³dulo), com mapa de mêÂ³dulos na margem
-(`.rail-modules`) em cada aula ê¢â¬â padrêÂ£o canêÂ´nico atual da skill `formato-curso-v3`.
+Estrutura de 3 níveis (Curso → Trilha → Módulo), com mapa de módulos na margem
+(`.rail-modules`) em cada aula — padrão canônico atual da skill `formato-curso-v3`.
 
 ## Origem & privacidade
 
-O conteêÂºdo foi extraêÂ­do do canal ARCKHÉ.NCIA e **reescrito** em prosa didêÂ¡tica ê¢â¬â o site
-**nêÂ£o expêÂµe nomes de membros**. O dump bruto do Telegram (mensagens originais com autores)
-êÂ© mantido **apenas localmente** e nêÂ£o faz parte deste repositêÂ³rio pêÂºblico.
+O conteúdo foi extraído do canal ARCKHÉ AI.NCIA e **reescrito** em prosa didática — o site
+**não expõe nomes de membros**. O dump bruto do Telegram (mensagens originais com autores)
+é mantido **apenas localmente** e não faz parte deste repositório público.
 
 ---
 
-Parte do ecossistema **[ARCKHÉ AI](https://ARCKHÉ AI)**.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inemancia)**.
