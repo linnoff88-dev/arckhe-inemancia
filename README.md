@@ -1,4 +1,4 @@
-[![arckhe-inemancia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inemancia/)
+[![arckhe-ncia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ncia/)
 
 # ARCKHÉ AI.NCIA — o caderno do canal, virado curso
 
@@ -48,4 +48,4 @@ O conteúdo foi extraído do canal ARCKHÉ AI.NCIA e **reescrito** em prosa did�
 
 ---
 
-Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inemancia)**.
+Parte do ecossistema **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ncia)**.
